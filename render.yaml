@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: cotrim-meta-webhook
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: META_VERIFY_TOKEN
+        value: cotrim2026
+      - key: API_KEY
+        value: cotrim-crm-key-2026
+      - key: META_APP_SECRET
+        value: ""
